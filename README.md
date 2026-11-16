@@ -13,7 +13,7 @@ I run GKE, GitOps and cloud cost work for AI products, including LLM observabili
 
 - **Depth:** Python and Kubernetes internals.
 - **AI infrastructure:** Deployment patterns for open-weights models (vLLM, serverless GPUs).
-- **Cost:** Cut monthly messaging spend by ~88% (Confluent to GCP managed Kafka, 2026). Cut AWS infrastructure spend by 50–60% with Spot and RDS tuning in 2025. That AWS number is not the GCP migration.
+- **Cost:** Cut monthly messaging spend by ~88% (Confluent to GCP MSAK, 2026). Cut AWS infrastructure spend by 50–60% with Spot and RDS tuning in 2025. That AWS number is not the GCP migration.
 - **Digital Garden & Social Brand:** Sharing learnings in SRE, FinOps and Charlie Munger's mental models across LinkedIn and X/Twitter.
 
 ---
@@ -23,11 +23,12 @@ I run GKE, GitOps and cloud cost work for AI products, including LLM observabili
 My best work involves zero-downtime cutovers and significant architectural shifts:
 
 - **[`aws-to-gcp-migration-playbook`](https://github.com/okpranavbansal/aws-to-gcp-migration-playbook)** — AWS ECS Fargate to GKE migration strategy, Workload Identity mapping and Gateway API rollout.
-- **Messaging cutover (Confluent to GCP managed Kafka)** — Cut ~88% of monthly messaging spend with a drain-and-repoint cutover inside a 4-hour window. No lost messages and no application code changes.
+- **Messaging cutover (Confluent to GCP MSAK)** — Cut ~88% of monthly messaging spend with a drain-and-repoint cutover inside a 4-hour window. No lost messages and no application code changes.
 - **MongoDB cutover (Atlas to GKE self-managed)** — Cut database licensing costs and established full governance by migrating from MongoDB Atlas to a self-managed replica set on GKE via the MongoDB Community Kubernetes Operator and mongot search.
 - **[`k8s-cost-optimizer`](https://github.com/okpranavbansal/k8s-cost-optimizer)** — Terraform and bash tooling for deep FinOps visibility, namespace cleanup and RDS/Spot tuning.
 - **[`gke-observability-stack`](https://github.com/okpranavbansal/gke-observability-stack)** — Datadog, Prometheus, Grafana and Loki patterns. The 80+ microservices and 9M+ MAU figures are ASTRA (OLX Indonesia) at Roundcircle, where I supported the observability move.
 - **[`llm-infra-on-bedrock`](https://github.com/okpranavbansal/llm-infra-on-bedrock)** — LLM inference patterns and agent observability.
+- **Serverless GPU inference (Gemma 4 on Cloud Run)** — Open-weights Gemma 4 deployment pattern on Cloud Run with NVIDIA L4 GPUs, Run:ai GCS streaming and vLLM FP8 quantization.
 
 ---
 
@@ -44,6 +45,7 @@ _The tools I use in production right now._
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat&logo=argo&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=flat&logo=langfuse&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ---
