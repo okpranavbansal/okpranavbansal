@@ -13,7 +13,7 @@ I run GKE, GitOps and cloud cost work for AI products, including LLM observabili
 
 - **Depth:** Python and Kubernetes internals.
 - **AI infrastructure:** Deployment patterns for open-weights models (vLLM, serverless GPUs).
-- **Cost:** Cut monthly messaging spend by ~88% (Confluent to GCP MSAK, 2026). Cut AWS infrastructure spend by 50–60% with Spot and RDS tuning in 2025. That AWS number is not the GCP migration.
+- **Cost & FinOps:** Cut monthly GCP spend by ~44% (compute right-sizing, idle compute cleanup, AI workload tuning and GCS/container-image/AI governance policies). Cut monthly messaging spend by ~88% (Confluent to GCP MSAK, 2026) and AWS infrastructure spend by 50–60% with Spot and RDS tuning in 2025. That AWS number is not the GCP migration.
 - **Digital Garden & Social Brand:** Sharing learnings in SRE, FinOps and Charlie Munger's mental models across LinkedIn and X/Twitter.
 
 ---
