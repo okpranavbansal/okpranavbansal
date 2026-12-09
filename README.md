@@ -5,7 +5,7 @@
 
 Gurugram, India | [Portfolio Website](https://okpranavbansal.github.io) | [LinkedIn](https://www.linkedin.com/in/okpranavbansal/) | [Email](mailto:okpranavbansal@gmail.com) | [X](https://x.com/okpranavbansal)
 
-I run GKE, GitOps and cloud cost work for AI products, including LLM observability with Datadog and Langfuse. 
+I run GKE, GitOps and cloud cost work for AI products, including LLM observability with Datadog and Langfuse.
 
 ---
 
