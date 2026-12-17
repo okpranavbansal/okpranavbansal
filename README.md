@@ -22,13 +22,14 @@ I run GKE, GitOps and cloud cost work for AI products, including LLM observabili
 
 My best work involves zero-downtime cutovers and significant architectural shifts:
 
-- **[`aws-to-gcp-migration-playbook`](https://github.com/okpranavbansal/aws-to-gcp-migration-playbook)** — AWS ECS Fargate to GKE migration strategy, Workload Identity mapping and Gateway API rollout.
+- **[`aws-to-gcp-migration-playbook`](https://github.com/okpranavbansal/aws-to-gcp-migration-playbook)** — AWS ECS Fargate to GKE migration playbook, Workload Identity mapping and Gateway API rollout.
 - **Messaging cutover (Confluent to GCP MSAK)** — Cut ~88% of monthly messaging spend with a drain-and-repoint cutover inside a 4-hour window. No lost messages and no application code changes.
-- **MongoDB cutover (Atlas to GKE self-managed)** — Cut database licensing costs and established full governance by migrating from MongoDB Atlas to a self-managed replica set on GKE via the MongoDB Community Kubernetes Operator and mongot search.
-- **[`k8s-cost-optimizer`](https://github.com/okpranavbansal/k8s-cost-optimizer)** — Terraform and bash tooling for deep FinOps visibility, namespace cleanup and RDS/Spot tuning.
-- **[`gke-observability-stack`](https://github.com/okpranavbansal/gke-observability-stack)** — Datadog, Prometheus, Grafana and Loki patterns. The 80+ microservices and 9M+ MAU figures are ASTRA (OLX Indonesia) at Roundcircle, where I supported the observability move.
-- **[`llm-infra-on-bedrock`](https://github.com/okpranavbansal/llm-infra-on-bedrock)** — LLM inference patterns and agent observability.
+- **MongoDB cutover (Atlas to GKE self-managed)** — Cut database licensing costs and established full governance by migrating from MongoDB Atlas to a self-managed replica set on GKE via the MongoDB Community Kubernetes Operator and `mongot` search.
+- **[`k8s-cost-optimizer`](https://github.com/okpranavbansal/k8s-cost-optimizer)** — Terraform modules and Bash scripts for AWS ECS Fargate Spot (50/50) orchestration alongside ECR lifecycle, CloudWatch retention, task right-sizing and unused EIP/ALB cleanup.
+- **[`gke-observability-stack`](https://github.com/okpranavbansal/gke-observability-stack)** — GKE Prometheus + Grafana + Loki + Tempo observability stack with Workload Identity and Kustomize overlays. The 80+ microservices and 9M+ MAU figures are ASTRA (OLX Indonesia) at Roundcircle, where I supported the New Relic to Datadog/Loki move.
+- **[`llm-infra-on-bedrock`](https://github.com/okpranavbansal/llm-infra-on-bedrock)** — Terraform and container patterns for LLM microservices running on AWS Bedrock, ECS Fargate and Confluent Cloud Kafka.
 - **Serverless GPU inference (Gemma 4 on Cloud Run)** — Open-weights Gemma 4 deployment pattern on Cloud Run with NVIDIA L4 GPUs, Run:ai GCS streaming and vLLM FP8 quantization.
+- **Systems C (`gram`)** — Built a Vim-style terminal text editor from scratch in C (POSIX `termios`, raw escape-sequence terminal I/O and incremental search).
 
 ---
 
