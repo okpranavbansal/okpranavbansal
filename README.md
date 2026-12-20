@@ -27,9 +27,11 @@ My best work involves zero-downtime cutovers and significant architectural shift
 - **MongoDB cutover (Atlas to GKE self-managed)** — Cut database licensing costs and established full governance by migrating from MongoDB Atlas to a self-managed replica set on GKE via the MongoDB Community Kubernetes Operator and `mongot` search.
 - **[`k8s-cost-optimizer`](https://github.com/okpranavbansal/k8s-cost-optimizer)** — Terraform modules and Bash scripts for AWS ECS Fargate Spot (50/50) orchestration alongside ECR lifecycle, CloudWatch retention, task right-sizing and unused EIP/ALB cleanup.
 - **[`gke-observability-stack`](https://github.com/okpranavbansal/gke-observability-stack)** — Reference GKE observability stack (Prometheus, Grafana, Loki, Tempo with Workload Identity and Kustomize). In production: supported ASTRA (OLX Indonesia, 80+ microservices serving 9M+ MAU) migrating from New Relic to Datadog/Loki, and operated Wyzard telemetry on Datadog and Langfuse.
+- **[`sre-runbooks`](https://github.com/okpranavbansal/sre-runbooks)** — Production incident runbooks, SLO alert policies and on-call cutover checklists for Kubernetes, Cloud DNS and Kafka.
 - **[`llm-infra-on-bedrock`](https://github.com/okpranavbansal/llm-infra-on-bedrock)** — AWS-era Terraform and Kubernetes reference patterns for LLM microservices running on AWS Bedrock, ECS Fargate and Kafka.
+- **[`kafka-realtime-analytics`](https://github.com/okpranavbansal/kafka-realtime-analytics)** — Real-time analytics platform built with Apache Kafka, Apache Pinot and Apache Superset (Hackathon 2025 Runner-Up).
 - **Serverless GPU inference (Gemma 4 on Cloud Run)** — Open-weights Gemma 4 deployment pattern on Cloud Run with NVIDIA L4 GPUs, Run:ai GCS streaming and vLLM FP8 quantization.
-- **Systems C (`gram`)** — Built a Vim-style terminal text editor from scratch in C (POSIX `termios`, raw escape-sequence terminal I/O and incremental search).
+- **[`gram-text-editor`](https://github.com/okpranavbansal/gram-text-editor)** — Built a Vim-style terminal text editor from scratch in C (POSIX `termios`, raw escape-sequence terminal I/O and incremental search).
 
 ---
 
